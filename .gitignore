@@ -36,3 +36,12 @@ weights/
 # Environment variables
 .env
 .env.*
+
+# Project-specific artifacts
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.zip
+*.tar
+*.tar.gz
